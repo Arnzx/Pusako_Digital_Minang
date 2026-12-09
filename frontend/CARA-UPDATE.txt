@@ -1,0 +1,28 @@
+PUSAKO DIGITAL MINANG — CARA MEMASANG PEMBARUAN
+
+1. Tutup tab website PUSAKO yang sedang terbuka.
+2. Buka folder website yang sekarang digunakan, yaitu folder yang berisi index.html.
+3. Buat salinan cadangan folder tersebut terlebih dahulu.
+4. Ekstrak seluruh isi ZIP pembaruan ini LANGSUNG ke folder yang berisi index.html.
+5. Jika Windows menanyakan tindakan untuk file yang namanya sama, pilih “Replace the files in the destination”.
+6. Pastikan index.html, app.js, baraja-data.js, styles.css, dan folder assets berada pada tingkat folder yang sama.
+7. Jangan membuat folder Pusako-Digital-Minang baru di dalam folder Pusako-Digital-Minang yang lama.
+8. Buka index.html yang berada di folder tersebut.
+9. Jika tab lama masih terbuka, tekan Ctrl + F5.
+
+PEMBARUAN BARAJA MINANG
+- 30 materi belajar: 10 Pemula, 10 Menengah, dan 10 Lanjutan.
+- 60 soal kuis: 20 soal untuk setiap tingkat.
+- Kuis interaktif diletakkan tepat setelah bagian materi belajar.
+- Setiap sesi mengacak urutan pertanyaan.
+- Kartu Adat Pernikahan Minangkabau diarahkan ke halaman detail /budaya/adat-pernikahan.
+
+Jika kartu masih tidak dapat dibuka setelah langkah di atas, pastikan file yang dibuka adalah index.html yang sama dengan file yang baru ditimpa, bukan salinan lama di folder unduhan lain.
+
+
+PEMBARUAN KALENDER EVENT & FESTIVAL
+- Kalender bulanan interaktif tersedia pada halaman Event & Festival.
+- Pengunjung dapat berpindah bulan dan tahun, memilih tanggal, memfilter kategori, serta mencari agenda.
+- Tanggal yang ditandai hanya digunakan jika memiliki rujukan publik.
+- Pacu Jawi, Batagak Penghulu, Festival Randang, dan Makan Bajamba tetap ditampilkan sebagai tradisi dengan jadwal dinamis jika tanggal khususnya belum diumumkan.
+- Sumber tanggal, lokasi, dan penyelenggara dirangkum pada KALENDER-EVENT.md.

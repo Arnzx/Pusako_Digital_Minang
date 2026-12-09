@@ -1,0 +1,25 @@
+PERBAIKAN HALAMAN ADAT PERNIKAHAN MINANGKABAU
+Tanggal: 4 Desember 2026
+
+PENYEBAB
+Halaman Adat Pernikahan tidak terbuka karena data tambahan pada expanded-content.js tersimpan dalam array bertingkat yang tidak sesuai dengan struktur data artikel. Fungsi perender mengira setiap elemen adalah satu bagian artikel, lalu mencoba membaca array bertingkat sebagai paragraf/tabel. Hal tersebut memicu TypeError dan menghentikan proses render halaman.
+
+PERBAIKAN
+1. Empat bagian tambahan materi pernikahan dipisahkan menjadi entri bagian artikel tersendiri.
+2. Ditambahkan normalizeArticleSections() sebagai perlindungan agar kelompok bagian yang tersimpan bertingkat dapat dipulihkan sebelum dirender.
+3. Rute /budaya/adat-pernikahan tetap dipertahankan.
+4. Tautan kartu budaya ke #/budaya/adat-pernikahan tetap dipertahankan.
+5. Isi materi dan foto tidak diganti oleh materi atau foto generik.
+
+PENGUJIAN
+- node --check app.js: lulus.
+- node --check expanded-content.js: lulus.
+- Simulasi pemuatan seluruh berkas JavaScript: lulus.
+- Render langsung rute #/budaya/adat-pernikahan: lulus.
+- Kartu budaya menghasilkan href #/budaya/adat-pernikahan: lulus.
+- Kartu budaya menghasilkan data-card-route /budaya/adat-pernikahan: lulus.
+- Halaman detail berhasil menghasilkan 17 bagian artikel.
+- Tidak muncul halaman 404 pada simulasi render.
+
+BATAS PENGUJIAN
+Pengujian ini memverifikasi eksekusi JavaScript dan hasil render melalui harness DOM minimal. Klik fisik pada browser pengguna belum dapat diuji dari perangkat pengguna. Setelah ZIP dipasang, lakukan Ctrl+F5 dan klik kartu Adat Pernikahan Minangkabau.
