@@ -459,44 +459,66 @@ function pageAbout(){
 function pageAkun(){
  return `
  <section class="page-section account-section">
-   <div class="section-heading">
-     <span class="eyebrow">PUSAKO DIGITAL MINANG</span>
+   <header class="account-header">
+     <span class="account-eyebrow">PUSAKO DIGITAL MINANG</span>
      <h1>Akun Pengguna</h1>
-     <p>Masuk atau buat akun untuk menggunakan fitur pengguna.</p>
-   </div>
+     <p>Kelola profil dan pantau perjalanan belajar Bahasa Minangkabau dengan tampilan yang lebih rapi, hangat, dan nyaman digunakan.</p>
+   </header>
 
    <div class="account-card">
-     <div class="account-tabs">
-       <button type="button" class="account-tab active" data-account-tab="login">Masuk</button>
-       <button type="button" class="account-tab" data-account-tab="register">Daftar</button>
+     <aside class="account-brand">
+       <div class="account-brand-inner">
+         <span class="account-brand-eyebrow">PUSAKO DIGITAL MINANG</span>
+         <h2>Baraja jo hati.</h2>
+         <span class="account-brand-rule"></span>
+         <p>Simpan progres belajar kosakata, pantau riwayat kuis budaya, dan jadilah bagian dari pelestari warisan Minangkabau.</p>
+       </div>
+     </aside>
+
+     <div class="account-panel">
+       <div class="account-tabs">
+         <button type="button" class="account-tab active" data-account-tab="login">Masuk</button>
+         <button type="button" class="account-tab" data-account-tab="register">Daftar</button>
+       </div>
+
+       <form id="login-form" class="account-form">
+         <div class="account-form-head">
+           <h2>Selamat Datang Kembali</h2>
+           <p>Masuk untuk melihat profil dan riwayat kuis Anda.</p>
+         </div>
+         <div class="account-field">
+           <label for="login-email">Email</label>
+           <input id="login-email" name="email" type="email" placeholder="nama@email.com" autocomplete="email" required>
+         </div>
+         <div class="account-field">
+           <label for="login-password">Password</label>
+           <input id="login-password" name="password" type="password" placeholder="Masukkan password" autocomplete="current-password" required>
+         </div>
+         <button type="submit">Masuk</button>
+         <p id="login-status" role="status"></p>
+       </form>
+
+       <form id="register-form" class="account-form" hidden>
+         <div class="account-form-head">
+           <h2>Buat Akun Baru</h2>
+           <p>Daftar gratis untuk mulai menyimpan progres belajar Anda.</p>
+         </div>
+         <div class="account-field">
+           <label for="register-nama">Nama Lengkap</label>
+           <input id="register-nama" name="nama" type="text" placeholder="Masukkan nama lengkap" autocomplete="name" required>
+         </div>
+         <div class="account-field">
+           <label for="register-email">Email</label>
+           <input id="register-email" name="email" type="email" placeholder="nama@email.com" autocomplete="email" required>
+         </div>
+         <div class="account-field">
+           <label for="register-password">Password</label>
+           <input id="register-password" name="password" type="password" placeholder="Minimal 8 karakter" minlength="8" autocomplete="new-password" required>
+         </div>
+         <button type="submit">Daftar</button>
+         <p id="register-status" role="status"></p>
+       </form>
      </div>
-
-     <form id="login-form" class="account-form">
-       <h2>Selamat Datang Kembali!</h2>
-       <label for="login-email">Email</label>
-       <input id="login-email" name="email" type="email" placeholder="Masukkan email" required>
-
-       <label for="login-password">Password</label>
-       <input id="login-password" name="password" type="password" placeholder="Masukkan password" required>
-
-       <button type="submit">Masuk</button>
-       <p id="login-status" role="status"></p>
-     </form>
-
-     <form id="register-form" class="account-form" hidden>
-       <h2>Buat Akun Baru</h2>
-       <label for="register-nama">Nama Lengkap</label>
-       <input id="register-nama" name="nama" type="text" placeholder="Masukkan nama lengkap" required>
-
-       <label for="register-email">Email</label>
-       <input id="register-email" name="email" type="email" placeholder="Masukkan email" required>
-
-       <label for="register-password">Password</label>
-       <input id="register-password" name="password" type="password" placeholder="Minimal 8 karakter" minlength="8" required>
-
-       <button type="submit">Daftar</button>
-       <p id="register-status" role="status"></p>
-     </form>
    </div>
  </section>`;
 }
